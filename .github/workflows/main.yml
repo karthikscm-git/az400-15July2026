@@ -1,0 +1,10 @@
+name:  HelloGitHub
+
+on:  push
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: First step
+        run: echo "This is my job"  
